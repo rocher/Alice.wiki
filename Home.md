@@ -44,14 +44,10 @@ With Alice, you can collaborate in a variety of ways:
      towards coding excellence.
 
    * Start the development and integration of other problem sources: take a
-     look at what's planned for [Codigame](codingame/TODO.md) and [Advent of
-     Code](advent_of_code/TODO.md).
+     look at what's planned for Codingame and Advent of Code.
 
    * Integrate new sources of problems or challenges, learning sites or
-     references. For example, would make sense to have Rosetta Code somehow
-     integrated in Alice?
-
-   * Check the [TODO](TODO.md) for more ideas.
+     references.
 
 Alice is still in the early stages of development, and things are likely to
 change as we continue to refine and improve the framework. While Alice is
