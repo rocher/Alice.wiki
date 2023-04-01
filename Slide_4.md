@@ -13,4 +13,4 @@
     puzzles.
 
 ---
-> [<< PREV](Slide_3.md) | [NEXT >>](Slide_5.md)
+> [<< PREV](Slide_3) | [NEXT >>](Slide_5)

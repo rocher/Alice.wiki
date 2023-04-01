@@ -12,4 +12,4 @@
     users.
 
 ---
-> [<< PREV](Slide_2.md) | [NEXT >>](Slide_4.md)
+> [<< PREV](Slide_2) | [NEXT >>](Slide_4)

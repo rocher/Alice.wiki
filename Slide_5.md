@@ -14,4 +14,4 @@
     involved and helps create a dynamic and engaged community around Alice.
 
 ---
-> [<< PREV](Slide_4.md) | [NEXT >>](Slide_6.md)
+> [<< PREV](Slide_4) | [NEXT >>](Slide_6)
