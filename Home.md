@@ -26,6 +26,12 @@ limits.
 
 With Alice, you can collaborate in a variety of ways.
 
+### Participate
+
+If you like Problems, Puzzles, programming Challenges and Ada, then Alice
+offers you a good place to share your knowledge, learn or improve you skills,
+or inspire others with your proposals.
+
 You can focus your collaboration participating in the Problems offered by any of
 the supported Problem Sources. So as a Participant, you can:
 
@@ -55,7 +61,10 @@ the supported Problem Sources. So as a Participant, you can:
   * Refactor code: share and export common functionality as new elements in the
     [Euler Tools](https://github.com/rocher/euler_tools) library.
 
-As a Developer, you can:
+### Develop
+
+If you'd like to help Alice support more Proble Sources or enhance the existing
+implementations, then, as a Developer, you can:
 
   * Develop new GUI interfaces using your preferred graphic library: GTK, Gnoga,
     SDL or SFML, to mention some of them. Current state of Alice includes a
