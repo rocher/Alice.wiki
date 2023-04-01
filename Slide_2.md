@@ -11,4 +11,4 @@
     Alice framework itself.
 
 ---
-> [<< PREV](Slide_1.md) | [NEXT >>](Slide_3.md)
+> [<< PREV](Slide_1) | [NEXT >>](Slide_3)
