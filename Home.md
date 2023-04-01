@@ -24,30 +24,57 @@ limits.
 
 ## Collaboration
 
-With Alice, you can collaborate in a variety of ways:
+With Alice, you can collaborate in a variety of ways.
 
-  * Implementing new solutions to challenging problems: there are +800 problems
-    in Project Euler!
-    * Improve algorithms of provided implementations.
-    * Implement new algorithms.
-    * Use parallelism to explore the search space using multiple tasks.
-    * Share and export common functionality as new elements in the [Euler
-      Tools](https://github.com/rocher/euler_tools) library.
-    * Create awesome visualizations to problem solutions.
-    * Explore algorithm behavior of problem solutions by adding new parameters.
+You can focus your collaboration participating in the Problems offered by any of
+the supported Problem Sources. So as a Participant, you can:
 
-  * Develop new GUI interfaces using your preferred graphic library: GTK, SDL,
-    SFML or LVGL, to mention some of them.
+  * Implement new solutions in Ada: there are +800 Problems in Project Euler,
+    tons of Puzzles in Codingame and hundreds of challenges in Advent of Code
+    (currently, only Project Euler is supported, more to come in the future).
 
-  * Refactor and improve the Alice framework itself to inspire new concepts
-    towards coding excellence.
+  * Learn Ada by example: improve the design and implementation shared by other
+    participants, or take inspiration from them to apply new language features
+    and [SOLID](https://en.wikipedia.org/wiki/SOLID) design concepts.
 
-  * Start the development and integration of other problem sources: take a look
-    at what's planned for Codingame and Advent of Code.
+  * Create awesome visualizations: there is a GUI interface that Problems can
+    use to implement a solution. Use it to visualize how the algorithm works,
+    how the search space is explored, how the algorithm approaches the solution
+    or to show whatever you can imagine!
 
-  * Integrate new sources of problems, challenges, learning sites or references.
+  * Use parallelism: explore the search space of a Problem using multiple tasks,
+    if possible. If you're learning Ada, its a good practice to take a
+    sequential solution and transform it to a parallel one. Combine parallelism
+    with graphical visualizations...and enjoy the experience!
 
-  * Enhance the design of current implementations.
+  * Explore algorithm behavior: take any Problem, possibly already implemented,
+    and add new parameters to compare its performance. For example, *What
+    happens when the search space is explored in the reverse sense?*, *What if
+    more tasks are launched in parallel?* (Amdahl? Gustafson?)
+
+  * Refactor code: share and export common functionality as new elements in the
+    [Euler Tools](https://github.com/rocher/euler_tools) library.
+
+As a Developer, you can:
+
+  * Develop new GUI interfaces using your preferred graphic library: GTK, Gnoga,
+    SDL or SFML, to mention some of them. Current state of Alice includes a
+    Gnoga implementation that uses an HTML canvas to provide the GUI that
+    Problems of Project Euler can use to create visualizations. And this only
+    the starting point! There are many combinations of Problem Sources and GUI
+    implementations, each of them with different requirements and possibilities.
+
+  * Refactor and improve the Alice framework to inspire new concepts, refactor
+    abstractions, apply SOLID principles, use advanced language features and
+    flexible designs. Multiple iterations are usually required to achieve coding
+    excellence, and Alice is not an exception.
+
+  * Start the development and integration of other Problem Sources: starting
+    from a simple CLI, adding specific features for the selected Problem Source,
+    and finally adding a new GUI .
+
+  * Integrate new Problem Sources: propose new challenges, learning sites or
+    references. For example, *How we could integrate Rosseta Code in Alice?*
 
 Alice is still in the early stages of development, and things are likely to
 change as we continue to refine and improve the framework. While Alice is still
