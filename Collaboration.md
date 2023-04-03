@@ -1,6 +1,6 @@
 <img src="Alice_Adventures.png" width="250" />
 
-# COLLABORATION IN ALICE
+# Collaboration in Alice
 
 ## Introduction
 
@@ -14,8 +14,6 @@
   * Alice also includes a collaborative environment that allows developers to
     contribute to the framework and improve its functionality and performance.
 
----
-
 ## Two Types of Collaboration
 
   * Alice has two types of collaborators: participants and developers.
@@ -25,8 +23,6 @@
     
   * Developers are users who focus on contributing to the development of the
     Alice framework itself.
-
----
 
 ## Participants
 
@@ -39,8 +35,6 @@
     developers, ensuring that the framework is effective and reliable for all
     users.
 
----
-
 ## Developers
 
   * Developers bring their technical expertise to the Alice project.
@@ -52,8 +46,6 @@
   * Developers also help shape the implementation and development of Alice,
     making it a more powerful and flexible tool for solving problems and
     puzzles.
-
----
 
 ## Collaboration and Innovation
 
@@ -68,8 +60,6 @@
   * This virtuous cycle of collaboration and innovation benefits everyone
     involved and helps create a dynamic and engaged community around Alice.
 
----
-
 ## Conclusion
 
   * Alice is a flexible Ada programming language framework designed for learning
@@ -82,6 +72,3 @@
     
   * Join the Alice community today and start solving problems, contributing to
     the development of the framework, and inspiring coding excellence!
-
----
-
