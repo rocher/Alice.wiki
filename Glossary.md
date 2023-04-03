@@ -5,12 +5,15 @@
 In the Alice framework some words are used in a special sense, not too different
 from the usual sense, but *with an intent*.
 
-  * **Developer** : One of the two possible collaborating roles in Alice.
-    Developers collaborate in Alice by designing Interfaces and implementing
-    Runners.
+### Developer
 
-  * **CLI** : Command Line Interfaces are the most basic interfaces that a
-    Program in Alice can implement to find the solution of a Problem.
+One of the two possible collaborating roles in Alice. Developers collaborate in
+Alice by designing Interfaces and implementing Runners.
+
+### CLI
+
+Command Line Interfaces are the most basic interfaces that a Program in Alice
+can implement to find the solution of a Problem.
 
    * **GUI** : Graphical User Interfaces are the most advanced interfaces that a
     Program in Alice can implement to find the solution, give the answer and
