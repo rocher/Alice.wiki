@@ -17,12 +17,17 @@ See also [Collaboration](Collaboration), [Develop](Develop)
 Command Line Interfaces are the most basic interfaces that a Program in Alice
 can implement to find the solution of a Problem.
 
+See also [Project Euler
+CLI](https://github.com/rocher/Alice/blob/main/project_euler/src/cli/project_euler-cli.ads).
+
 #### GUI
 
 Graphical User Interfaces are the most advanced interfaces that a Program in
 Alice can implement to find the solution, give the answer and draw interesting
 visualizations. In some cases, graphical interaction is the main way a Problem
 is solved (e.g. graphical Puzzles of Codingame).
+
+See also [Project Euler GUI](https://github.com/rocher/Alice/blob/main/project_euler/src/gui/project_euler-gui.ads).
 
 #### Interface
 
@@ -68,7 +73,12 @@ available interface in Alice, implements an algorithm to find the solution.
 
 Software artifact used to create a program that can show a Problem solution,
 check the validity of that solution or test it against a set of test cases.
+
 Runners usually implement only one of the interfaces that problems can implement
 (CLI or GUI), but not both. Runners are specifically designed to work with a
 Problem Source. For example, a GUI Runner for Project Euler problems is
 different from a Runner for CodinGame problems. This may change in the future.
+See also [Project Euler CLI
+Runner](https://github.com/rocher/Alice/blob/main/project_euler/src/cli/project_euler-cli-runner.ads),
+[Project Euler GUI
+Runner](https://github.com/rocher/Alice/blob/main/project_euler/src/gui/runner/project_euler-gui_runner.ads)
