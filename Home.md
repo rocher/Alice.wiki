@@ -28,7 +28,7 @@ limits.
 
 If you're new to Alice and want to start solving problems, follow these steps:
 
-  * Install [Alire ↗](https://ada.alire.dev) on your machine.
+  * Install [Alire ↗](https://alire.ada.dev) on your machine.
 
   * Get Alice from Alire. 
 
