@@ -62,7 +62,7 @@ main kind of interfaces: CLI and GUI.
 
 Collection of mathematical problems or programming challenges that can be
 implemented as a Program in Alice. Currently, only [Project
-Euler [↗] ](https://projecteuler.net) is supported.
+Euler ↗](https://projecteuler.net) is supported.
 
 #### Program
 
