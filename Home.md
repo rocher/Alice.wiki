@@ -12,7 +12,7 @@ Code](https://adventofcode.com) (currently, only support for Project Euler is
 present in Alice). With Alice, you can flex your coding muscles and work on
 problems that challenge your creativity, logic, and problem-solving skills.
 
-At the heart of Alice is a commitment to [Coding Excellence](Coding-Excellence),
+At the heart of Alice is a commitment to [Coding Excellence](Coding_Excellence),
 and Ada is the perfect language to bring this vision to life. As a high-level
 programming language designed for safety, reliability, and efficiency, Ada
 provides a powerful and flexible toolset for programmers to create robust and
@@ -21,6 +21,40 @@ code that is easy to read and maintain, helping to ensure that your programs are
 error-free and performant. So whether you're a seasoned Ada programmer or new to
 the language, Alice is the perfect platform to hone your skills and push your
 limits.
+
+## Getting Started
+
+### For Participants
+
+If you're new to Alice and want to start solving problems, follow these steps:
+
+  * Install [Alire ↗](https://ada.alire.dev) on your machine.
+
+  * Get Alice from Alire. 
+
+  * Browse the available Problem Sources and choose one to work on.
+
+  * Implement your solution and submit it to the community for feedback and
+    comparison.
+
+Check out our [Participant's Guide](TODO) for more detailed information.
+
+### For Developers
+
+If you want to contribute to Alice's development, here are some resources to get
+you started:
+
+  * Clone the Alice repository from GitHub.
+
+  * Check the issues tab to see what needs to be worked on.
+
+  * Fork the repository and create a branch for your changes.
+
+  * Implement your changes and submit a pull request for review.
+
+Check out our [Developer's Guide](TODO) for more detailed information.
+
+## Status
 
 Alice is still in the early stages of development, and things are likely to
 change as we continue to refine and improve the framework. While Alice is still
