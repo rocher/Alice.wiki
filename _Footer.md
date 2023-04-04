@@ -1,5 +1,5 @@
 
-[Home](Home) | [Collaboration](Collaboration) | [Participate](Participate) | [Develop](Develop) | [License](License)
+[Home](Home) | [Collaboration](Collaboration) | [Participate](Participate) | [Develop](Develop) | [Glossary](Glossary) | [License](License)
 
 ---
 License
