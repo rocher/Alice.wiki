@@ -23,7 +23,28 @@ that your programs are error-free and performant. So whether you're a seasoned
 Ada programmer or new to the language, Alice is the perfect platform to hone
 your skills and push your limits.
 
+It's important to make clear that Alice is not a replacement for other
+problem-solving platforms, but rather a complementary tool that can enhance the
+experience of participants and provide a unique perspective on solving problems.
 
+## Collaboration
+
+There are two types of collaboration that can take place in Alice: Participant
+and Developer collaboration.
+
+Participant collaboration is all about solving problems provided by the Problem
+Sources and sharing your solutions with the community. Participants can also
+provide feedback and suggestions to help improve the platform.
+
+On the other hand, Developer collaboration is focused on improving and extending
+the Alice platform itself. This can include adding support for new Problem
+Sources, improving existing functionality, and implementing new features.
+
+Both types of collaboration are essential for the success of Alice and we
+welcome contributions from anyone who is interested in helping to build a
+vibrant and supportive community.
+
+See also [Collaboration](Collaboration).
 
 ## Getting Started
 
@@ -61,11 +82,18 @@ information.
 
 ## Status
 
-Alice is still in the early stages of development, and things are likely to
-change as we continue to refine and improve the framework. While Alice is still
-a work in progress, it is already starting to take shape as a robust and usable
-tool for exploring the challenges of the aforementioned _Problem Sources_. For
-example, to solve a Project Euler problem, there are two interfaces you can
-implement: CLI, a basic Command Line Interface; and GUI, a generic Graphical
-User Interface to create visual representations. Take a look at some of the
-provided examples.
+Alice is still in the early stages of definition and development, and things are
+likely to change as we continue to refine and improve the framework. While Alice
+is still a work in progress, it is already starting to take shape as a robust
+and usable tool for exploring the challenges of the aforementioned Problem
+Sources.
+
+There may be features or Problem Sources that are not yet supported, and some
+existing features may still be under development. This is especially true for
+newer Problem Sources, such as those from Codingame, where support is still
+being defined. We understand that this may be frustrating for some users, but we
+want to assure everyone that we are doing our best to provide a complete and
+robust platform that will benefit the entire community.
+
+We welcome feedback and suggestions from users on how we can improve and
+prioritize our development efforts to better serve their needs.

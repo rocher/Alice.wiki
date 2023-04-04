@@ -24,7 +24,7 @@
   * Developers are users who focus on contributing to the development of the
     Alice framework itself.
 
-## Participants
+### Participants
 
   * Participants bring a fresh perspective to the problems and puzzles in Alice.
     
@@ -37,7 +37,7 @@
 
 See also [Participate](Participate).
 
-## Developers
+### Developers
 
   * Developers bring their technical expertise to the Alice project.
 
@@ -67,10 +67,10 @@ See also [Develop](Develop).
 ## Conclusion
 
   * Alice is a flexible Ada programming language framework designed for learning
-    and inspiring [Coding Excellence](Coding Excellence).
+    and inspiring [Coding Excellence](Coding_Excellence).
   
-  * By fostering collaboration between participants and developers, Alice
-    creates a dynamic and engaged community of users who are passionate about
+  * By fostering collaboration between participants and developers, Alice aims
+    to create a dynamic and engaged community of users who are passionate about
     solving problems and puzzles and improving the performance and functionality
     of the framework.
     
