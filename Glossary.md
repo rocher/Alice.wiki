@@ -10,7 +10,8 @@ from the usual sense, but *with an intent*.
 One of the two possible collaborating roles in Alice. Developers collaborate in
 Alice by designing Interfaces and implementing Runners.
 
-See also [Collaboration](Collaboration), [Develop](Develop)
+See also [Collaboration](Collaboration), [Develop](Develop), [Coding
+Excellence](Coding_Excellence).
 
 #### CLI
 
@@ -43,7 +44,8 @@ in Alice by developing programs to solve Problems. Can put the focus on many
 aspects of the solution: efficiency, visualization, complexity, multitasking
 etc.
 
-See also [Collaboration](Collaboration), [Participate](Participate).
+See also [Collaboration](Collaboration), [Participate](Participate), [Coding
+Excellence](Coding_Excellence).
 
 #### Plotter
 
