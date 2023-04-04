@@ -41,11 +41,25 @@ descriptive variable names, writing clear and concise comments, and organizing
 code into functions and modules. This makes the code more readable and easier to
 understand.
 
+> *Write high-quality, efficient, and maintainable code that meets the project
+> requirements and follows industry best practices.*
+
+## Collaboration
+
+Participants can collaborate with each other to solve puzzles and share code,
+learning from each other's approaches and gaining insights into new techniques.
+
+> *Develop code that is well-designed, well-organized, and well-documented,
+> using consistent coding standards and style.*
+
 ## Peer review
 
 Developers can engage in peer review, where other developers review their code
 and provide feedback. This can help identify potential issues or bugs, and
 improve the overall quality of the code.
+
+> *Create software that is easy to understand, modify, and extend, while
+> minimizing errors and maximizing reliability.*
 
 ## Testing
 
@@ -53,16 +67,17 @@ Developers and participants can use testing frameworks to test their code and
 ensure that it works as expected. This can include unit tests, integration
 tests, and system tests.
 
+> *Test code thoroughly to ensure that it works as intended and is resilient to
+> changes.*
+
 ## Continuous integration and deployment
 
 Developers can use continuous integration and deployment tools to automatically
 build, test, and deploy new versions of Alice. This ensures that changes are
 thoroughly tested and deployed quickly.
 
-## Collaboration
-
-Participants can collaborate with each other to solve puzzles and share code,
-learning from each other's approaches and gaining insights into new techniques.
+> *Embrace a mindset of continuous improvement, where code is regularly reviewed,
+> tested, and refactored to ensure it is of the highest quality possible.*
 
 ## Code metrics
 

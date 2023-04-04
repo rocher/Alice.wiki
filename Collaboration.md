@@ -35,6 +35,8 @@
     developers, ensuring that the framework is effective and reliable for all
     users.
 
+See also [Participate](Participate).
+
 ## Developers
 
   * Developers bring their technical expertise to the Alice project.
@@ -46,6 +48,8 @@
   * Developers also help shape the implementation and development of Alice,
     making it a more powerful and flexible tool for solving problems and
     puzzles.
+
+See also [Develop](Develop).
 
 ## Collaboration and Innovation
 
@@ -63,7 +67,7 @@
 ## Conclusion
 
   * Alice is a flexible Ada programming language framework designed for learning
-    and inspiring coding excellence.
+    and inspiring [Coding Excellence](Coding Excellence).
   
   * By fostering collaboration between participants and developers, Alice
     creates a dynamic and engaged community of users who are passionate about
