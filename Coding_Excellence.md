@@ -70,4 +70,5 @@ Developers and participants can use code metrics tools to measure the quality of
 their code, such as complexity, readability, and maintainability. This can help
 identify areas for improvement and ensure that the code is of high quality.
 
+---
 ¹ Other principles are also considered: DRY, KISS, YAGNI or Law of Demeter.
