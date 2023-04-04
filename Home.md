@@ -4,23 +4,26 @@
 
 ## Presentation
 
-Alice is an open source Ada programming language framework designed to help
-programmers implement and explore different solutions to problems from various
-sources, including [Project Euler](https://projecteuler.net),
-[Codingame](https://codingame.com) and [Advent of
-Code](https://adventofcode.com) (currently, only support for Project Euler is
-present in Alice). With Alice, you can flex your coding muscles and work on
-problems that challenge your creativity, logic, and problem-solving skills.
+Alice, *Adventures for Learning and Inspiring Coding Excellence*, is an open
+source Ada programming language framework designed to help programmers implement
+and explore different solutions to problems from various Problem Sources, like
+[Project Euler ↗](https://projecteuler.net), [Codingame
+↗](https://codingame.com) and [Advent of Code ↗](https://adventofcode.com)
+(currently, only support for Project Euler is present in Alice). With Alice, you
+can flex your coding muscles and work on problems that challenge your
+creativity, logic, and problem-solving skills.
 
 At the heart of Alice is a commitment to [Coding Excellence](Coding_Excellence),
-and Ada is the perfect language to bring this vision to life. As a high-level
-programming language designed for safety, reliability, and efficiency, Ada
-provides a powerful and flexible toolset for programmers to create robust and
-scalable software solutions. With Ada, you can write clean, concise, and elegant
-code that is easy to read and maintain, helping to ensure that your programs are
-error-free and performant. So whether you're a seasoned Ada programmer or new to
-the language, Alice is the perfect platform to hone your skills and push your
-limits.
+and Ada ad SPARK are the perfect languages to bring this vision to life. As a
+high-level programming language designed for safety, reliability, and
+efficiency, Ada provides a powerful and flexible toolset for programmers to
+create robust and scalable software solutions. With Ada, you can write clean,
+concise, and elegant code that is easy to read and maintain, helping to ensure
+that your programs are error-free and performant. So whether you're a seasoned
+Ada programmer or new to the language, Alice is the perfect platform to hone
+your skills and push your limits.
+
+
 
 ## Getting Started
 
@@ -37,7 +40,8 @@ If you're new to Alice and want to start solving problems, follow these steps:
   * Implement your solution and submit it to the community for feedback and
     comparison.
 
-Check out our [Participant's Guide](TODO) for more detailed information.
+Check out our [Participant's Guide](Under_Development) for more detailed
+information.
 
 ### For Developers
 
@@ -52,7 +56,8 @@ you started:
 
   * Implement your changes and submit a pull request for review.
 
-Check out our [Developer's Guide](TODO) for more detailed information.
+Check out our [Developer's Guide](Under_Development) for more detailed
+information.
 
 ## Status
 

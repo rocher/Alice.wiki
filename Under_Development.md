@@ -1,6 +1,6 @@
 <img src="Alice_Adventures.png" width="250" />
 
-# TODO
+# Wiki Page Under Development
 
 Thank you for your interest in Alice! We are currently working on developing
 various pages for our wiki to provide better documentation for our platform. We
