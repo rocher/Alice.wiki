@@ -3,7 +3,7 @@
 # Coding Excellence
 
 At Alice, we believe that coding excellence can be achieved by embracing Ada,
-SPARK, and SOLID principles[^1]. We strive to create a community of both
+SPARK, and SOLID principles¹. We strive to create a community of both
 participants and developers who are passionate about software development and
 committed to continuous learning and improvement.
 
@@ -70,4 +70,4 @@ Developers and participants can use code metrics tools to measure the quality of
 their code, such as complexity, readability, and maintainability. This can help
 identify areas for improvement and ensure that the code is of high quality.
 
-[^1]: Other principles are also considered: DRY, KISS, YAGNI or Law of Demeter.
+¹ Other principles are also considered: DRY, KISS, YAGNI or Law of Demeter.
