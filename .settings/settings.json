@@ -22,5 +22,6 @@
     "markdown.extension.tableFormatter.normalizeIndentation": true,
     "cSpell.words": [
         "Codingame"
-    ]
+    ],
+    "window.zoomLevel": 1.7
 }
