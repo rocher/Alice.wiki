@@ -2,19 +2,20 @@
 
 # Welcome to the Alice wiki!
 
+
+> Alice : *Adventures for Learning and Inspiring Coding Excellence*
+
 ## Presentation
 
-Alice, *Adventures for Learning and Inspiring Coding Excellence*, is an open
-source Ada programming language framework designed to help programmers implement
-and explore different solutions to problems from various Problem Sources, like
-[Project Euler ↗](https://projecteuler.net), [Codingame
-↗](https://codingame.com) and [Advent of Code ↗](https://adventofcode.com)
-(currently, only support for Project Euler is present in Alice). With Alice, you
-can flex your coding muscles and work on problems that challenge your
-creativity, logic, and problem-solving skills.
+Alice is an open source Ada programming language framework designed to help
+programmers implement and explore different solutions to problems from various
+Problem Sources, like [Project Euler ↗](https://projecteuler.net), [Codingame
+↗](https://codingame.com) and [Advent of Code ↗](https://adventofcode.com)¹.
+With Alice, you can flex your coding muscles and work on problems that challenge
+your creativity, logic, and problem-solving skills.
 
 At the heart of Alice is a commitment to [Coding Excellence](Coding_Excellence),
-and Ada ad SPARK are the perfect languages to bring this vision to life. As a
+and Ada and SPARK are the perfect languages to bring this vision to life. As a
 high-level programming language designed for safety, reliability, and
 efficiency, Ada provides a powerful and flexible toolset for programmers to
 create robust and scalable software solutions. With Ada, you can write clean,
@@ -56,10 +57,12 @@ If you're new to Alice and want to start solving problems, follow these steps:
 
   * Get Alice from Alire. 
 
-  * Browse the available Problem Sources and choose one to work on.
+  * Browse the available Problem Sources in Alice and explore how to work in it.
+    
+  * Choose a problem to work on.
 
   * Implement your solution and submit it to the community for feedback and
-    comparison.
+    comments.
 
 Check out our [Participant's Guide](Under_Development) for more detailed
 information.
@@ -97,3 +100,6 @@ robust platform that will benefit the entire community.
 
 We welcome feedback and suggestions from users on how we can improve and
 prioritize our development efforts to better serve their needs.
+
+---
+¹Currently, only support for Project Euler is present in Alice.
