@@ -11,7 +11,7 @@ The proposed collaboration model for Alice involves three key components
    * The Participant's own repository
 
 <p align="center">
-    <img src="repositories.png" width="80%" />
+    <img src="repositories.png" width="90%" />
 </p>
 
 ## Alice Platform
