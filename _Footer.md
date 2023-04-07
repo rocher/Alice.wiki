@@ -1,5 +1,5 @@
 
-[Home](Home) | [Coding Excellence](Coding_Excellence) | [Collaboration Roles](Collaboration-Roles) | (Collaboration Mode)[Collaborarion-Mode] | [Participate](Participate) | [Develop](Develop) | [Glossary](Glossary) | [License](License)
+[Home](Home) | [Coding Excellence](Coding_Excellence) | [Collaboration Roles](Collaboration-Roles) | [Collaboration Model](Collaborarion-Model) | [Participate](Participate) | [Develop](Develop) | [Glossary](Glossary) | [License](License)
 
 ---
 License
