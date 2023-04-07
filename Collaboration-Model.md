@@ -1,6 +1,6 @@
 <img src="Alice_Adventures.png" width="250" />
 
-# Collaborative Model in Alice
+# Collaboration Model in Alice
 
 > *A Unified Approach for Participants and Developers*
 
