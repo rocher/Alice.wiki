@@ -1,6 +1,6 @@
 <img src="Alice_Adventures.png" width="250" />
 
-# Collaboration in Alice
+# Collaboration Roles in Alice
 
 ## Introduction
 
@@ -11,12 +11,12 @@
     such as Project Euler, Codingame, or Advent of Code, and share their
     solutions with other users.
 
-  * Alice also includes a collaborative environment that allows developers to
+  * Alice also includes a collaborative environment that allows Developers to
     contribute to the framework and improve its functionality and performance.
 
 ## Two Types of Collaboration
 
-  * Alice has two types of collaborators: participants and developers.
+  * Alice has two types of collaborators: Participants and Developers.
   
   * Participants are users who focus on solving problems and puzzles using the
     Alice framework.
@@ -58,7 +58,7 @@ See also [Develop](Develop).
     
   * Participants who are passionate about solving problems and puzzles may also
     be interested in contributing to the development of the framework, and
-    developers who are passionate about software development may be interested
+    Developers who are passionate about software development may be interested
     in solving problems and puzzles using the framework.
   
   * This virtuous cycle of collaboration and innovation benefits everyone
@@ -69,10 +69,7 @@ See also [Develop](Develop).
   * Alice is a flexible Ada programming language framework designed for learning
     and inspiring [Coding Excellence](Coding_Excellence).
   
-  * By fostering collaboration between participants and developers, Alice aims
+  * By fostering collaboration between Participants and Developers, Alice aims
     to create a dynamic and engaged community of users who are passionate about
     solving problems and puzzles and improving the performance and functionality
     of the framework.
-    
-  * Join the Alice community today and start solving problems, contributing to
-    the development of the framework, and inspiring coding excellence!
