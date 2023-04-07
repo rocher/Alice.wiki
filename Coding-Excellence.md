@@ -4,22 +4,22 @@
 
 At Alice, we believe that coding excellence can be achieved by embracing Ada,
 SPARK, and SOLID principles¹. We strive to create a community of both
-participants and developers who are passionate about software development and
+Participants and Developers who are passionate about software development and
 committed to continuous learning and improvement.
 
-To achieve coding excellence in Alice, developers and participants can follow
+To achieve coding excellence in Alice, Developers and Participants can follow
 good coding practices, engage in peer review, use testing frameworks, utilize
 continuous integration and deployment tools, collaborate, and use code metrics
 tools to measure the quality of their code.
 
-For participants, we encourage the use of Ada and SPARK as programming languages
+For Participants, we encourage the use of Ada and SPARK as programming languages
 to develop reliable, secure, and high-performance code. We provide support to a
 rich set of Problem Sources through interfaces that participants can implement
 to solve Problems and explore different algorithms and data structures. We also
 emphasize the importance of writing clear and maintainable code by following
 SOLID principles.
 
-For developers, we are committed to creating a robust and extensible platform.
+For Developers, we are committed to creating a robust and extensible platform.
 We encourage the use of SOLID principles in designing and implementing new
 features and functionality, and we provide a collaborative development
 environment where developers can share knowledge and experience.
@@ -29,14 +29,14 @@ best practices, we recognize that we are not perfect. We know that there is
 always room for improvement, and we are committed to continuously enhancing
 Alice to provide the best possible user experience.
 
-We welcome feedback and suggestions from our community of participants and
-developers, as they play an essential role in helping us achieve our goals. With
+We welcome feedback and suggestions from our community of Participants and
+Developers, as they play an essential role in helping us achieve our goals. With
 their contributions and support, we can work together to create a vibrant and
 thriving platform for learning and inspiring coding excellence.
 
 ## Good coding practices
 
-Developers and participants can follow good coding practices, such as using
+Developers and Participants can follow good coding practices, such as using
 descriptive variable names, writing clear and concise comments, and organizing
 code into functions and modules. This makes the code more readable and easier to
 understand.
@@ -63,7 +63,7 @@ improve the overall quality of the code.
 
 ## Testing
 
-Developers and participants can use testing frameworks to test their code and
+Developers and Participants can use testing frameworks to test their code and
 ensure that it works as expected. This can include unit tests, integration
 tests, and system tests.
 
@@ -81,7 +81,7 @@ thoroughly tested and deployed quickly.
 
 ## Code metrics
 
-Developers and participants can use code metrics tools to measure the quality of
+Developers and Participants can use code metrics tools to measure the quality of
 their code, such as complexity, readability, and maintainability. This can help
 identify areas for improvement and ensure that the code is of high quality.
 
