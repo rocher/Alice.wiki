@@ -3,16 +3,16 @@
 # Welcome to the Alice wiki!
 
 
-> Alice : *Adventures for Learning and Inspiring Coding Excellence*
+> **Alice** : *Adventures for Learning and Inspiring Coding Excellence*
 
 ## Presentation
 
 Alice is an open source Ada programming language framework designed to help
 programmers implement and explore different solutions to problems from various
-Problem Sources, like [Project Euler ↗](https://projecteuler.net), [Codingame
-↗](https://codingame.com) and [Advent of Code ↗](https://adventofcode.com)¹.
-With Alice, you can flex your coding muscles and work on problems that challenge
-your creativity, logic, and problem-solving skills.
+Problem Sources¹, like [Project Euler ↗](https://projecteuler.net), [Codingame
+↗](https://codingame.com) and [Advent of Code ↗](https://adventofcode.com). With
+Alice, you can flex your coding muscles and work on problems that challenge your
+creativity, logic, and problem-solving skills.
 
 At the heart of Alice is a commitment to [Coding Excellence](Coding_Excellence),
 and Ada and SPARK are the perfect languages to bring this vision to life. As a
