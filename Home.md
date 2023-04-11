@@ -13,21 +13,21 @@ Problem Sources¹, like Project Euler, Codingame or Advent of Code. With Alice,
 you can flex your coding muscles and work on problems that challenge your
 creativity, logic, and problem-solving skills.
 
-At the heart of Alice is a commitment to [Coding Excellence](Coding_Excellence),
-and Ada and SPARK are the perfect languages to bring this vision to life. As a
-high-level programming language designed for safety, reliability, and
-efficiency, Ada provides a powerful and flexible toolset for programmers to
-create robust and scalable software solutions. With Ada, you can write clean,
-concise, and elegant code that is easy to read and maintain, helping to ensure
-that your programs are error-free and performant. So whether you're a seasoned
-Ada programmer or new to the language, Alice is the perfect platform to hone
-your skills and push your limits.
+At the heart of Alice is a commitment to Coding Excellence, and Ada and SPARK
+are the perfect languages to bring this vision to life. As a high-level
+programming language designed for safety, reliability, and efficiency, Ada
+provides a powerful and flexible toolset for programmers to create robust and
+scalable software solutions. With Ada, you can write clean, concise, and elegant
+code that is easy to read and maintain, helping to ensure that your programs are
+error-free and performant. So whether you're a seasoned Ada programmer or new to
+the language, Alice is the perfect platform to hone your skills and push your
+limits.
 
 It's important to make clear that Alice is not a replacement for other
 problem-solving platforms, but rather a complementary tool that can enhance the
 experience of participants and provide a unique perspective on solving problems.
 
-See also [Problem Sources](Problem-Sources).
+> See also [Problem Sources](Problem-Sources), [Coding Excellence](Coding-Excellence).
 
 ## Collaboration
 
@@ -46,7 +46,7 @@ Both types of collaboration are essential for the success of Alice and we
 welcome contributions from anyone who is interested in helping to build a
 vibrant and supportive community.
 
-See also [Collaboration Roles](Collaboration-Roles).
+> See also [Collaboration Roles](Collaboration-Roles).
 
 ## Getting Started
 
@@ -65,8 +65,8 @@ If you're new to Alice and want to start solving problems, follow these steps:
   * Implement your solution and submit it to the community for feedback and
     comments.
 
-Check out our [Participant's Guide](Under_Development) for more detailed
-information.
+> Check out our [Participant's Guide](Under_Development) for more detailed
+> information.
 
 ### For Developers
 
@@ -81,8 +81,8 @@ you started:
 
   * Implement your changes and submit a pull request for review.
 
-Check out our [Developer's Guide](Under_Development) for more detailed
-information.
+> Check out our [Developer's Guide](Under_Development) for more detailed
+> information.
 
 ## Status
 
