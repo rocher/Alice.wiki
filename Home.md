@@ -9,9 +9,8 @@
 
 Alice is an open source Ada programming language framework designed to help
 programmers implement and explore different solutions to problems from various
-Problem Sources¹, like [Project Euler ↗](https://projecteuler.net), [Codingame
-↗](https://codingame.com) and [Advent of Code ↗](https://adventofcode.com). With
-Alice, you can flex your coding muscles and work on problems that challenge your
+Problem Sources¹, like Project Euler, Codingame or Advent of Code. With Alice,
+you can flex your coding muscles and work on problems that challenge your
 creativity, logic, and problem-solving skills.
 
 At the heart of Alice is a commitment to [Coding Excellence](Coding_Excellence),
@@ -27,6 +26,8 @@ your skills and push your limits.
 It's important to make clear that Alice is not a replacement for other
 problem-solving platforms, but rather a complementary tool that can enhance the
 experience of participants and provide a unique perspective on solving problems.
+
+See also [Problem Sources](Problem-Sources).
 
 ## Collaboration
 
@@ -45,7 +46,7 @@ Both types of collaboration are essential for the success of Alice and we
 welcome contributions from anyone who is interested in helping to build a
 vibrant and supportive community.
 
-See also [Collaboration](Collaboration).
+See also [Collaboration Roles](Collaboration-Roles).
 
 ## Getting Started
 
@@ -102,4 +103,7 @@ We welcome feedback and suggestions from users on how we can improve and
 prioritize our development efforts to better serve their needs.
 
 ---
-¹Currently, only support for Project Euler is present in Alice.
+¹Currently, only support for Project Euler is present in Alice. See also
+[Project Euler ↗](https://projecteuler.net), [Codingame
+↗](https://codingame.com) or [Advent of Code ↗](https://adventofcode.com) in
+case you don't know them.
