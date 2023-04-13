@@ -32,12 +32,13 @@ knowledge with others.
 
 It's important to make clear that Alice is not a replacement for other
 problem-solving platforms, but rather a complementary tool that can enhance the
-experience of participants and provide a unique perspective on solving problems.
+experience of Participants and provide a unique perspective on solving problems.
 
 So whether you're a seasoned Ada programmer or new to the language, Alice is the
 perfect platform to hone your skills and push your limits.
 
-> See also [Problem Sources](Problem-Sources), [Coding Excellence](Coding-Excellence).
+> See also [Problem Sources](Problem-Sources), [Coding
+> Excellence](Coding-Excellence).
 
 ## Collaboration
 
@@ -58,7 +59,7 @@ vibrant and supportive community.
 
 > See also [Collaboration Roles](Collaboration-Roles).
 
-## Getting Started
+## [draft]  Getting Started
 
 ### For Participants
 
