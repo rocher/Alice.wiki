@@ -6,8 +6,8 @@
 <pre>
    <code>
    <a href="https://github.com/rocher/Alice/wiki/Home">Home</a>
-     |
-     |— Collaboration
-     |  |— [Collaboration Model](Collaboration-Model)
+   │
+   ├─ Collaboration
+   │  |— [Collaboration Model](Collaboration-Model)
     </code>
 </pre>
