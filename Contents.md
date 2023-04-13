@@ -2,7 +2,7 @@
 
 # Tree of Contents
 
-<pre><code><a href="Home"><b><u>Alice Wiki Home Page</u></b></a>
+<pre><code fontsize="110%"><a href="Home"><b><u>Alice Wiki Home Page</u></b></a>
  │
  ├─ <a href="Coding-Excellence"><b>Coding Excellence</b></a>
  │
