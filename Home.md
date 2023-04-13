@@ -14,18 +14,28 @@ you can flex your coding muscles and work on problems that challenge your
 creativity, logic, and problem-solving skills.
 
 At the heart of Alice is a commitment to Coding Excellence, and Ada and SPARK
-are the perfect languages to bring this vision to life. As a high-level
-programming language designed for safety, reliability, and efficiency, Ada
-provides a powerful and flexible toolset for programmers to create robust and
-scalable software solutions. With Ada, you can write clean, concise, and elegant
-code that is easy to read and maintain, helping to ensure that your programs are
-error-free and performant. So whether you're a seasoned Ada programmer or new to
-the language, Alice is the perfect platform to hone your skills and push your
-limits.
+are the perfect languages to bring this vision to life. With Ada, you can write
+clean, concise, and elegant code that is easy to read and maintain, helping to
+ensure that your programs are error-free and performant. 
+
+At Alice, we are committed to promoting coding excellence and helping our
+Participants improve their skills. Alice provides a powerful set of libraries
+and tools that can be used to complement their existing solutions for any
+Problem Source.
+
+These tools enable programmers to enhance their solutions graphically in a
+seamless and easy way, which can help them better understand the algorithms
+they've developed and more effectively communicate their solutions to others.
+
+We also encourage Participants to engage in discussions and share their
+knowledge with others.
 
 It's important to make clear that Alice is not a replacement for other
 problem-solving platforms, but rather a complementary tool that can enhance the
 experience of participants and provide a unique perspective on solving problems.
+
+So whether you're a seasoned Ada programmer or new to the language, Alice is the
+perfect platform to hone your skills and push your limits.
 
 > See also [Problem Sources](Problem-Sources), [Coding Excellence](Coding-Excellence).
 
