@@ -4,10 +4,13 @@
 
 
 <pre>
-   <code style="line-height:1">
+   <code>
    <a href="https://github.com/rocher/Alice/wiki/Home">Home</a>
    │
    ├─ Collaboration
-   │  |— [Collaboration Model](Collaboration-Model)
+   │  ├─ <a href="https://github.com/rocher/Alice/wiki/Collaboration-Model">Model</a>
+   │  ├─ <a href="https://github.com/rocher/Alice/wiki/Collaboration-Roles">Roles</a>
+   │     ├─ <a href="https://github.com/rocher/Alice/wiki/Participate">Participate</a>
+   │     └─ <a href="https://github.com/rocher/Alice/wiki/Develop">Develop</a>
     </code>
 </pre>
