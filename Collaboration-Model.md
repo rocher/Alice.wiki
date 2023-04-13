@@ -4,10 +4,10 @@
 
 > *A Unified Approach for Participants and Developers*
 
-The proposed collaboration model for Alice involves three key components
+The proposed collaboration model for Alice involves three key artifacts
 
    * The Alice platform
-   * A repository for each Problem Source
+   * A data repository for each Problem Source
    * The Participant's own repository
 
 <p align="center">
