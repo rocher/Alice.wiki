@@ -2,24 +2,24 @@
 
 # Tree of Contents
 
-<pre><code><a href="https://github.com/rocher/Alice/wiki/Home"><b><u>Alice Wiki Home Page</u></b></a>
+<pre><code><a href="Home"><b><u>Alice Wiki Home Page</u></b></a>
  │
- ├─ <a href="https://github.com/rocher/Alice/wiki/Coding-Excellence"><b>Coding Excellence</b></a>
+ ├─ <a href="Coding-Excellence"><b>Coding Excellence</b></a>
  │
  ├─ <u>Collaboration</u>
- │   ├─ <a href="https://github.com/rocher/Alice/wiki/Use-Cases">Use Cases</a>
- │   ├─ <a href="https://github.com/rocher/Alice/wiki/Collaboration-Model">Model</a>
- │   └─ <a href="https://github.com/rocher/Alice/wiki/Collaboration-Roles">Roles</a>
- │      ├─ <a href="https://github.com/rocher/Alice/wiki/Participate">Participate</a>
- │      └─ <a href="https://github.com/rocher/Alice/wiki/Develop">Develop</a>
+ │   ├─ <a href="Use-Cases">Use Cases</a>
+ │   ├─ <a href="Collaboration-Model">Model</a>
+ │   └─ <a href="Collaboration-Roles">Roles</a>
+ │      ├─ <a href="Participate">Participate</a>
+ │      └─ <a href="Develop">Develop</a>
  │
  ├─ <u>Problem Sources</u>
- │   ├─ <a href="https://github.com/rocher/Alice/wiki/Problem-Sources">Overview</a>
+ │   ├─ <a href="Problem-Sources">Overview</a>
  │   ├─ Project Euler
  │   ├─ CodinGame
  │   └─ Advent of Code
  │
  ├─ <a href="Glossary"><b>Glossary</b></a>
  │
- └─ <a href="https://github.com/rocher/Alice/wiki/License"><b>License</b></a>
+ └─ <a href="License"><b>License</b></a>
 </code></pre>
