@@ -5,7 +5,7 @@
 
 <pre>
    <code>
-   <a href="htpps://github.com/rocher/Alice/wiki/Home">Home</a>
+   <a href="https://github.com/rocher/Alice/wiki/Home">Home</a>
      |
      |— Collaboration
      |  |— [Collaboration Model](Collaboration-Model)
