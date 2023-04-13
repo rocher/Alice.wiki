@@ -3,9 +3,11 @@
 # Tree of Concepts
 
 
-```md
-   [Home](Home)
+<pre>
+   <code>
+   <a href="htpps://github.com/rocher/Alice/wiki/Home">Home</a>
      |
      |— Collaboration
      |  |— [Collaboration Model](Collaboration-Model)
-```
+    </code>
+</pre>
