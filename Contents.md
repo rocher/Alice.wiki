@@ -2,8 +2,7 @@
 
 # Tree of Contents
 
-<pre><code>
-   <a href="https://github.com/rocher/Alice/wiki/Home" style="font-size:1.25em;"><b>Home</b></a>
+<pre><code>   <a href="https://github.com/rocher/Alice/wiki/Home" style="font-size:1.25em;"><b>Home</b></a>
    │
    ├─ <a href="https://github.com/rocher/Alice/wiki/Coding-Excellence"><b>Coding Excellence</b></a>
    │
