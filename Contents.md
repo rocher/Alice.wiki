@@ -1,7 +1,8 @@
 <img src="Alice_Adventures.png" width="250" />
 
-<pre style="font-size:1.25em;">
-   <code>
+# Tree of Contents
+
+<pre><code style="font-size:1.25em;">
    <a href="https://github.com/rocher/Alice/wiki/Home"><b>Home</b></a>
    │
    ├─ <a href="https://github.com/rocher/Alice/wiki/Coding-Excellence"><b>Coding Excellence</b></a>
@@ -11,5 +12,4 @@
    │  └─ <a href="https://github.com/rocher/Alice/wiki/Collaboration-Roles">Roles</a>
    │     ├─ <a href="https://github.com/rocher/Alice/wiki/Participate">Participate</a>
    │     └─ <a href="https://github.com/rocher/Alice/wiki/Develop">Develop</a>
-    </code>
-</pre>
+</code></pre>
