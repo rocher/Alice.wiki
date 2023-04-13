@@ -2,7 +2,7 @@
 
 # Tree of Contents
 
-<h3><pre><code><a href="https://github.com/rocher/Alice/wiki/Home"><b><u>Alice Wiki Home Page</u></b></a>
+<pre><code><a href="https://github.com/rocher/Alice/wiki/Home"><b><u>Alice Wiki Home Page</u></b></a>
  │
  ├─ <a href="https://github.com/rocher/Alice/wiki/Coding-Excellence"><b>Coding Excellence</b></a>
  │
@@ -22,4 +22,4 @@
  ├─ <a href="https://github.com/rocher/Alice/wiki/Glossary"><b>Glossary</b></a>
  │
  └─ <a href="https://github.com/rocher/Alice/wiki/License"><b>License</b></a>
-</code></pre></h3>
+</code></pre>
