@@ -1,5 +1,6 @@
 
-<pre><code><h3><a href="Contents">Tree of Contents</a></h3></code></pre>
+## [Contents](Contents)
+---
 License
 
 MIT (c) 2023 Francesc Rocher
