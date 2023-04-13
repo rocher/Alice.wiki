@@ -4,7 +4,7 @@
 
 
 <pre>
-   <code>
+   <code style="line-height:1">
    <a href="https://github.com/rocher/Alice/wiki/Home">Home</a>
    │
    ├─ Collaboration
