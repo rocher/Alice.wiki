@@ -1,9 +1,6 @@
 <img src="Alice_Adventures.png" width="250" />
 
-# Tree of Concepts
-
-
-<pre>
+<pre style="font-size:1.25em;">
    <code>
    <a href="https://github.com/rocher/Alice/wiki/Home"><b>Home</b></a>
    │
