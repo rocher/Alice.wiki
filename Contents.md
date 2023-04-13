@@ -19,5 +19,5 @@
  │   ├─ CodinGame
  │   └─ Advent of Code
  │
- └─ <a href="https://github.com/rocher/Alice/wiki/Glossary">Glossary</a>
+ └─ <a href="https://github.com/rocher/Alice/wiki/Glossary"><b>Glossary</b></a>
 </code></pre>
