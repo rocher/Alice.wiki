@@ -19,7 +19,7 @@
  │   ├─ CodinGame
  │   └─ Advent of Code
  │
- ├─ <a href="https://github.com/rocher/Alice/wiki/Glossary"><b>Glossary</b></a>
+ ├─ <a href="Glossary"><b>Glossary</b></a>
  │
  └─ <a href="https://github.com/rocher/Alice/wiki/License"><b>License</b></a>
 </code></pre>
