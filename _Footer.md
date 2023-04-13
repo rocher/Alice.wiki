@@ -1,5 +1,5 @@
 
-[Home](Home) | [Coding Excellence](Coding_Excellence) | [Collaboration Roles](Collaboration-Roles) | [Collaboration Model](Collaborarion-Model) | [Participate](Participate) | [Problem Sources](Problem-Sources) | [Develop](Develop) | [Glossary](Glossary) | [License](License)
+<h3><pre><code><a href="Contents">Tree of Contents</a></code></pre></h3>
 
 ---
 License
